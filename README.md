@@ -37,20 +37,7 @@ https://github.com/yourusername/question-builder
 
 ## Screenshots
 
-*(Add 3–5 screenshots here — strongly recommended)*
-
-<!-- Example layout suggestions -->
-
-![Creating a new question](screenshots/creating-new.png)  
-*Building a new multiple-correct question*
-
-![Editing by ID](screenshots/edit-existing.png)  
-*Loading question ID 47 for modification*
-
-![Category picker mode](screenshots/category-existing.png)  
-*Using existing categories from the loaded JSON*
-
-![JSON preview area](screenshots/preview-area.png)
+<img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/f8a3ba47-36c7-48ac-8426-273a8fa5a93e" />
 
 ## Requirements
 
